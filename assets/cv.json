@@ -139,8 +139,13 @@
       "status": "in_submission",
       "tags": ["Novel View Synthesis", "Video Diffusion", "Camera Control"],
       "description": "Fine-tuned from a pretrained video diffusion model, ViewNeXt turns a few posed images into novel views that accurately follow the target cameras. One model generates sparse views or a dense trajectory video, the latter as anchor views first, then the video between them.",
-      "links": {"project_page": "https://phai-lab.github.io/ViewNext/"},
-      "media": {"image": "media/viewnext.jpg"}
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.06207",
+        "project_page": "https://phai-lab.github.io/ViewNext/",
+        "code": "https://github.com/phai-lab/ViewNext",
+        "demo": "https://huggingface.co/spaces/Journey9ni/ViewNeXt"
+      },
+      "media": {"video": "media/viewnext.mp4"}
     },
     {
       "id": "ipe",
@@ -160,8 +165,12 @@
       "status": "in_submission",
       "tags": ["Physical Properties", "Video Diffusion", "World Model"],
       "description": "A feed-forward network that recovers dense, pixel-aligned maps of friction, density, and stiffness directly from real videos, without fitting a simulator to each scene. It fuses an appearance prior with a kinematic likelihood from a video generator as a per-cell Bayesian product, so one model handles scenes with or without physical interaction.",
-      "links": {},
-      "media": {"image": "media/physwm.png"}
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.06280",
+        "project_page": "https://inverse-physics-engine.github.io/",
+        "code": "https://github.com/phai-lab/IPE"
+      },
+      "media": {"video": "media/ipe.mp4"}
     },
     {
       "id": "cyberarena",
