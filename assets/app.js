@@ -99,7 +99,7 @@
   const renderPubMeta = (p) => {
     const parts = [];
     const hasAuthors = (p.authors || []).length;
-    if (p.venue) parts.push(esc(p.venue));
+    if (p.venue) parts.push(esc(p.venue.replace(' (Best Paper)', '')));
     else if (p.status === 'in_submission') parts.push('In submission');
     else if (p.status === 'ongoing') parts.push('Ongoing');
     else if (hasAuthors) parts.push('arXiv');
@@ -227,6 +227,9 @@
         : coleadSet.has(p.id)
           ? '<i class="fa-regular fa-star pub__star" aria-label="Co-led" title="Co-led"></i>'
           : '';
+      const award = (p.venue || '').includes('(Best Paper)')
+        ? '<span class="pub__award"><i class="fa-solid fa-trophy"></i> Best Paper</span>'
+        : '';
       const video = p.media && p.media.video ? esc(p.media.video) : '';
       const image = p.media && p.media.image ? esc(p.media.image) : '';
       const hasMedia = !!(video || image);
@@ -238,7 +241,7 @@
       const mediaBlock = hasMedia ? `<div class="pub__media">${mediaInner}</div>` : '';
       const body = `
         <div class="pub__body">
-          ${head || star ? `<p class="pub__meta">${star}${head}</p>` : ''}
+          ${head || star ? `<p class="pub__meta">${award}${star}${head}</p>` : ''}
           <h3 class="pub__title">${esc(p.title)}</h3>
           ${hasAuthors ? `<p class="pub__authors">${renderAuthors(p.authors)}</p>` : ''}
           ${p.description ? `<p class="pub__desc">${esc(p.description)}</p>` : ''}
