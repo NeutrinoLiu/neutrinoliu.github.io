@@ -112,6 +112,28 @@
   ],
   "projects": [
     {
+      "id": "encore",
+      "title": "ENCORE: Few-Shot Agentic Discovery of Manipulation Strategies",
+      "authors": [
+        {"name": "Yifan Kang"},
+        {"name": "Zihan Wang"},
+        {"name": "Zhiwen Fan"},
+        {"name": "Bangya Liu", "is_me": true}
+      ],
+      "venue": "WRL@NeurIPS (Best Paper), WAR@CoRL",
+      "year": 2026,
+      "status": "accepted",
+      "affiliation": "2077AI",
+      "tags": ["Embodied AI", "LLM Agents", "Robot Manipulation"],
+      "description": "Coding agents that discover manipulation strategies from a few demonstrations. Each demo is distilled into multi-view keyframes, gripper events, and the full trajectory, which the agent uses to write and refine a policy program. Reaches 96.3% success on LIBERO-PRO and 9/10 on real-robot handover and cup inversion.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.37359",
+        "project_page": "https://yifank.github.io/encore/",
+        "code": "https://github.com/YIFANK/encore"
+      },
+      "media": {"video": "https://yifank.github.io/encore/media/teaser.mp4"}
+    },
+    {
       "id": "omnihamer",
       "title": "OmniHaMeR: Foundation Model for Metric Hand Pose Estimation",
       "status": "ongoing",
@@ -250,28 +272,6 @@
         "dataset": "https://huggingface.co/datasets/2077AIDataFoundation/TouchScale"
       },
       "media": {"image": "https://touch-scale.github.io/assets/images/paper/data-collection.svg?v=public-release-1"}
-    },
-    {
-      "id": "encore",
-      "title": "ENCORE: Few-Shot Agentic Discovery of Manipulation Strategies",
-      "authors": [
-        {"name": "Yifan Kang"},
-        {"name": "Zihan Wang"},
-        {"name": "Zhiwen Fan"},
-        {"name": "Bangya Liu", "is_me": true}
-      ],
-      "venue": "WRL@NeurIPS (Best Paper), WAR@CoRL",
-      "year": 2026,
-      "status": "accepted",
-      "affiliation": "2077AI",
-      "tags": ["Embodied AI", "LLM Agents", "Robot Manipulation"],
-      "description": "Coding agents that discover manipulation strategies from a few demonstrations. Each demo is distilled into multi-view keyframes, gripper events, and the full trajectory, which the agent uses to write and refine a policy program. Reaches 96.3% success on LIBERO-PRO and 9/10 on real-robot handover and cup inversion.",
-      "links": {
-        "paper": "https://arxiv.org/abs/2609.37359",
-        "project_page": "https://yifank.github.io/encore/",
-        "code": "https://github.com/YIFANK/encore"
-      },
-      "media": {"video": "https://yifank.github.io/encore/media/teaser.mp4"}
     },
     {
       "id": "more",
