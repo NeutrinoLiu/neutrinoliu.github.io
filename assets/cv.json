@@ -1,5 +1,5 @@
 {
-  "announcement": "♫ I'm at NeurIPS 2026 in Atlanta. [Email me](mailto:liubangya@gmail.com) for a coffee chat! ☕ Catch [AnaDiffusion](https://anadiffusion.github.io/) and [VICO](https://arxiv.org/abs/2610.10782) in the main conference, and [VeriWorld](https://github.com/VITA-Group/VeriWorld) in the Evaluations & Datasets Track\n🏆 [ENCORE](https://yifank.github.io/encore/) won the Best Paper Award at the WRL workshop",
+  "announcement": "🏆 [ENCORE](https://yifank.github.io/encore/) won the Best Paper Award at the NeurIPS 2026 WRL workshop\n🎉 [CyberArena](https://cyber-arena.ai/), [TouchScale](https://touch-scale.github.io/), [OpenLongTail](https://openlongtail.github.io/) and [VEFX-Bench](https://xiangbogaobarry.github.io/VEFX-Bench/) are accepted to ICLR 2027",
   "profile": {
     "name": "Bangya Liu",
     "name_zh": "刘邦亚",
@@ -23,15 +23,14 @@
       }
     ],
     "bio": [
-      "I work where 3D vision, video generation, and embodied AI feed into each other: teaching models to read the geometry of a scene, imagine new versions of it, and act inside it through hands and robots.",
+      "Lately, most of my time goes to dexterous manipulation, agentic robotics, and reinforcement learning.",
       "I finished my Ph.D. at the [MadNets](https://madnets.cs.wisc.edu/) Lab (originally WiNGS) at UW–Madison in 2026, advised by [Prof. Suman Banerjee](https://pages.cs.wisc.edu/~suman/), moving between video DiTs, Gaussian splats, and the networking systems they run on. I've also been fortunate to work closely with [Prof. Zhiwen Fan](https://zhiwenfan.github.io/) at [PHAI Lab](https://phai-lab.github.io/), whose mentorship shaped much of how I think about 3D vision."
     ],
     "research_interests": [
       "Physical AI",
       "Dexterous manipulation",
-      "3D vision",
-      "Video generation",
-      "Spatial Intelligence"
+      "Reinforcement learning",
+      "World modeling"
     ],
     "photo": "media/portrait.jpeg",
     "links": {
@@ -47,6 +46,7 @@
     {
       "role": "Member of Technical Staff",
       "org": "Abaka.ai",
+      "logo": "media/logos/abaka.svg",
       "url": "https://abaka.ai/",
       "location": "Palo Alto, CA",
       "start": "Feb 2026",
@@ -55,6 +55,8 @@
     {
       "role": "Technical Advisor",
       "org": "2077 Ventures",
+      "logo": "media/logos/2077.png",
+      "logo_fill": true,
       "url": "https://2077.vc/",
       "location": "Mountain View, CA",
       "start": "Nov 2026",
@@ -63,6 +65,8 @@
     {
       "role": "Ph.D., Electrical and Computer Engineering",
       "org": "University of Wisconsin–Madison",
+      "type": "education",
+      "logo": "media/logos/uw-madison.png",
       "url": "https://www.engr.wisc.edu/department/electrical-computer-engineering/",
       "location": "Madison, WI",
       "start": "May 2021",
@@ -71,6 +75,7 @@
     {
       "role": "PhD MLE Intern",
       "org": "ByteDance, E-Commerce R&D",
+      "logo": "media/logos/bytedance.png",
       "location": "San Jose, CA",
       "start": "May 2025",
       "end": "Nov 2025"
@@ -78,6 +83,7 @@
     {
       "role": "PhD SDE Intern",
       "org": "ByteDance, Networking R&D",
+      "logo": "media/logos/bytedance.png",
       "location": "San Jose, CA",
       "start": "May 2024",
       "end": "Aug 2024"
@@ -85,6 +91,8 @@
     {
       "role": "Research Intern",
       "org": "Telefónica Research",
+      "logo": "media/logos/telefonica.png",
+      "logo_fill": true,
       "location": "Remote",
       "start": "Sept 2022",
       "end": "Sept 2023"
@@ -92,6 +100,8 @@
     {
       "role": "M.S., Electrical and Computer Engineering",
       "org": "University of Wisconsin–Madison",
+      "type": "education",
+      "logo": "media/logos/uw-madison.png",
       "location": "Madison, WI",
       "start": "Sept 2019",
       "end": "May 2021"
@@ -99,20 +109,52 @@
     {
       "role": "B.E., Electrical and Electronics",
       "org": "Huazhong University of Science and Technology",
+      "type": "education",
+      "logo": "media/logos/hust.png",
       "location": "Wuhan, China",
       "start": "Sept 2015",
       "end": "Jun 2019"
+    },
+    {
+      "role": "Research Intern",
+      "org": "University of Notre Dame",
+      "type": "education",
+      "logo": "media/logos/notre-dame.png",
+      "location": "Notre Dame, IN",
+      "start": "Jun 2018",
+      "end": "Aug 2018"
+    },
+    {
+      "role": "Summer School",
+      "org": "University of California, Berkeley",
+      "type": "education",
+      "logo": "media/logos/uc-berkeley.png",
+      "location": "Berkeley, CA",
+      "start": "Jun 2017",
+      "end": "Aug 2017"
     }
   ],
+  "news": [
+    {"date": "Dec 2026", "text": "[ENCORE](https://yifank.github.io/encore/) won the 🏆 Best Paper Award at the [NeurIPS 2026 WRL workshop](https://www.robot-learning.ml/2026/)."},
+    {"date": "Dec 2026", "text": "[CyberArena](https://cyber-arena.ai/), [TouchScale](https://touch-scale.github.io/), [OpenLongTail](https://openlongtail.github.io/) and [VEFX-Bench](https://xiangbogaobarry.github.io/VEFX-Bench/) accepted to ICLR 2027."},
+    {"date": "Nov 2026", "text": "[OpenLongTail](https://openlongtail.github.io/) won the 🏆 Best Paper Award at the [CoRL 2026 Grounded 4D WMs workshop](https://arlo0o.github.io/Grounded-Driving-World-Models_Workshop/)."},
+    {"date": "Nov 2026", "text": "[TouchScale](https://touch-scale.github.io/) accepted to the [CoRL 2026 Scaling H2R workshop](https://scaling-h2r-corl.github.io/), and [TouchTwin](https://touchtwin.github.io/) to [CoRL 2026 Late-Breaking Results](https://2026.corl.org/program/late-breaking-results)."},
+    {"date": "Oct 2026", "text": "[AnaDiffusion](https://anadiffusion.github.io/), [VICO](https://arxiv.org/abs/2610.10782) and [VeriWorld](https://github.com/VITA-Group/VeriWorld) accepted to NeurIPS 2026."},
+    {"date": "Sep 2026", "text": "[Behavior Uncloning](https://behavior-uncloning.github.io/) accepted to CoRL 2026."},
+    {"date": "Jul 2026", "text": "Finished my Ph.D. at UW–Madison and joined [Abaka AI](https://abaka.ai/) as Head of Research."}
+  ],
   "lead": [
-    "viewnext", "cyberarena", "encore", "transformer-slam", "byteloom", "privacy-aware-perception", "swings"
+    "viewnext", "cyberarena", "encore", "transformer-slam", "byteloom", "privacy-aware-perception", "swings",
+    "fiesta", "machsim", "rocket-chip-fpga"
   ],
   "colead": [
-    "ipe", "touchscale", "touchtwin", "spatialstack"
+    "ipe", "touchscale", "touchtwin", "spatialstack", "ego2contact"
   ],
+  "domains": ["Physical AI", "World Models", "3D Vision", "LLM & Agents", "Systems"],
   "projects": [
     {
       "id": "encore",
+      "domains": ["Physical AI", "LLM & Agents"],
       "title": "ENCORE: Few-Shot Agentic Discovery of Manipulation Strategies",
       "authors": [
         {"name": "Yifan Kang"},
@@ -120,11 +162,11 @@
         {"name": "Zhiwen Fan"},
         {"name": "Bangya Liu", "is_me": true}
       ],
-      "venue": "WRL@NeurIPS (Best Paper), WAR@CoRL",
+      "venue": "WRL@NeurIPS26 (Best Paper), WAR@CoRL26",
       "year": 2026,
       "status": "accepted",
       "affiliation": "2077AI",
-      "tags": ["Embodied AI", "LLM Agents", "Robot Manipulation"],
+      "tags": ["Physical AI", "LLM & Agents", "Robot Manipulation"],
       "description": "Coding agents that discover manipulation strategies from a few demonstrations. Each demo is distilled into multi-view keyframes, gripper events, and the full trajectory, which the agent uses to write and refine a policy program. Reaches 96.3% success on LIBERO-PRO and 9/10 on real-robot handover and cup inversion.",
       "links": {
         "paper": "https://arxiv.org/abs/2609.37359",
@@ -135,16 +177,18 @@
     },
     {
       "id": "omnihamer",
+      "domains": ["Physical AI", "3D Vision"],
       "title": "OmniHaMeR: Foundation Model for Metric Hand Pose Estimation",
       "status": "ongoing",
       "hidden": true,
       "affiliation": "2077AI",
-      "tags": ["Hand Pose", "ViT", "Vision Foundation Model", "Embodied AI"],
+      "tags": ["Physical AI", "3D Vision", "Hand Pose", "Vision Foundation Model"],
       "description": "A vision foundation model that maps arbitrary RGB, depth, mask, or multi-view inputs to metric hand meshes in world coordinates. Targets absolute-pose accuracy for VLA co-training, with a MapAnything-style backbone and a MANO head.",
       "links": {}
     },
     {
       "id": "viewnext",
+      "domains": ["3D Vision", "World Models"],
       "title": "ViewNeXt: Diffusion-Based View Synthesis Revisited",
       "authors": [
         {"name": "Jian Zhang", "equal_contribution": true},
@@ -157,9 +201,10 @@
         {"name": "Yipeng Wang"},
         {"name": "Zhiwen Fan"}
       ],
+      "venue": "arXiv26",
       "year": 2026,
       "status": "in_submission",
-      "tags": ["Novel View Synthesis", "Video Diffusion", "Camera Control"],
+      "tags": ["3D Vision", "World Models", "Novel View Synthesis", "Video Diffusion", "Camera Control"],
       "description": "Fine-tuned from a pretrained video diffusion model, ViewNeXt turns a few posed images into novel views that accurately follow the target cameras. One model generates sparse views or a dense trajectory video, the latter as anchor views first, then the video between them.",
       "links": {
         "paper": "https://arxiv.org/abs/2612.06207",
@@ -171,6 +216,7 @@
     },
     {
       "id": "ipe",
+      "domains": ["World Models", "Physical AI"],
       "title": "IPE: Inverse Physics Engine for Video",
       "authors": [
         {"name": "Nuo Chen"},
@@ -183,9 +229,10 @@
         {"name": "Gordon Wetzstein"},
         {"name": "Zhiwen Fan"}
       ],
+      "venue": "arXiv26",
       "year": 2026,
       "status": "in_submission",
-      "tags": ["Physical Properties", "Video Diffusion", "World Model"],
+      "tags": ["World Models", "Physical AI", "Physical Properties", "Video Diffusion"],
       "description": "A feed-forward network that recovers dense, pixel-aligned maps of friction, density, and stiffness directly from real videos, without fitting a simulator to each scene. It fuses an appearance prior with a kinematic likelihood from a video generator as a per-cell Bayesian product, so one model handles scenes with or without physical interaction.",
       "links": {
         "paper": "https://arxiv.org/abs/2612.06280",
@@ -196,6 +243,7 @@
     },
     {
       "id": "cyberarena",
+      "domains": ["LLM & Agents"],
       "title": "CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat",
       "authors": [
         {"name": "Bangya Liu", "is_me": true, "equal_contribution": true},
@@ -205,13 +253,15 @@
         {"name": "…"},
         {"name": "Tianneng Shi"},
         {"name": "Zhun Wang"},
+        {"name": "Wenbo Guo"},
         {"name": "Chenguang Wang"},
         {"name": "Dawn Song"}
       ],
       "year": 2026,
-      "status": "in_submission",
+      "venue": "ICLR27",
+      "status": "accepted",
       "affiliation": "2077AI",
-      "tags": ["LLM Agents", "Cybersecurity", "LLM Arena", "Benchmark"],
+      "tags": ["LLM & Agents", "Cybersecurity", "LLM Arena", "Benchmark"],
       "description": "An attack-defense CTF benchmark where the adversary is the benchmark. Two agents host identical vulnerable services and, over multiple rounds, exploit each other's service while patching their own. A dynamical latent-ability model places offense, defense, and challenge difficulty on one reference scale.",
       "links": {
         "paper": "https://arxiv.org/abs/2610.19005",
@@ -222,6 +272,7 @@
     },
     {
       "id": "touchtwin",
+      "domains": ["Physical AI"],
       "title": "TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real",
       "authors": [
         {"name": "Huiwen Han", "equal_contribution": true},
@@ -234,20 +285,21 @@
         {"name": "Bangya Liu", "is_me": true},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "LBR@CoRL",
+      "venue": "LBR@CoRL26",
       "year": 2026,
       "status": "accepted",
       "affiliation": "2077AI",
-      "tags": ["Embodied AI", "Tactile Sensing", "Real-to-Sim-to-Real", "Dexterous Manipulation"],
+      "tags": ["Physical AI", "Tactile Sensing", "Real-to-Sim-to-Real", "Dexterous Manipulation"],
       "description": "Rebuilds TouchScale glove recordings in MuJoCo, with the recorded touch setting each finger's contact and closing force. A policy trained on these replays grips at 0.99x the recorded force, versus 0.31x for pose imitation.",
       "links": {
-        "paper": "https://touchtwin.github.io/paper/touchtwin-corl-lbr.pdf",
+        "paper": "https://arxiv.org/abs/2611.17619",
         "project_page": "https://touchtwin.github.io/"
       },
       "media": {"video": "media/touchtwin.mp4"}
     },
     {
       "id": "touchscale",
+      "domains": ["Physical AI"],
       "title": "TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning",
       "authors": [
         {"name": "Dayou Li", "equal_contribution": true},
@@ -261,10 +313,10 @@
         {"name": "Masayoshi Tomizuka"},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "Scaling H2R@CoRL",
+      "venue": "ICLR27, Scaling H2R@CoRL26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Embodied AI", "Tactile Sensing", "Dataset", "Dexterous Manipulation"],
+      "tags": ["Physical AI", "Tactile Sensing", "Dataset", "Dexterous Manipulation"],
       "description": "A 500-hour dataset of synchronized human vision and touch, captured with a head-mounted RGB-D camera, two wrist cameras, and bimanual tactile gloves with 880 taxels each. Mid-training on TouchScale lifts robot task success from 22.5% to 57.5% across four contact-rich tasks and improves zero-shot contact prediction by 35.1%.",
       "links": {
         "project_page": "https://touch-scale.github.io/",
@@ -274,7 +326,38 @@
       "media": {"image": "https://touch-scale.github.io/assets/images/paper/data-collection.svg?v=public-release-1"}
     },
     {
+      "id": "ego2contact",
+      "domains": ["Physical AI"],
+      "title": "Ego2Contact: Predicting Touch from Egocentric Human Video for Contact-Rich Robot Manipulation",
+      "authors": [
+        {"name": "Qianqian Yang"},
+        {"name": "Dayou Li"},
+        {"name": "Bangya Liu", "is_me": true},
+        {"name": "Zihao Zhu"},
+        {"name": "Nuo Chen"},
+        {"name": "Siyuan Xu"},
+        {"name": "Hezhen Hu"},
+        {"name": "Chen Yu"},
+        {"name": "Rebecca Friesen"},
+        {"name": "Minghui Zheng"},
+        {"name": "Cynthia Hipwell"},
+        {"name": "Xiaoning Qian"},
+        {"name": "Kenji Shimada"},
+        {"name": "Zhiwen Fan"}
+      ],
+      "venue": "arXiv26",
+      "year": 2026,
+      "status": "in_submission",
+      "tags": ["Physical AI", "Tactile Sensing", "Egocentric", "Dexterous Manipulation"],
+      "description": "Learns a visual-tactile prior from egocentric human video and transfers it to robot hands as tactile input for policy learning. A canonical grid with anatomical correspondences unifies tactile gloves and robot hand layouts. Predicted touch raises real-robot post-training success from 27.5% to 45.0%.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.22932"
+      },
+      "media": {"image": "media/ego2contact.png"}
+    },
+    {
       "id": "more",
+      "domains": ["Physical AI"],
       "title": "Behavior Uncloning: Distilling Mode Redirection into Policy Weights without Inference-Time Steering",
       "authors": [
         {"name": "Hao Wang"},
@@ -286,10 +369,10 @@
         {"name": "Ruohan Zhang"},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "CoRL",
+      "venue": "CoRL26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Embodied AI", "VLA", "Diffusion Policy"],
+      "tags": ["Physical AI", "VLA", "Diffusion Policy"],
       "description": "MoRE (Mode Redirection) suppresses unsafe behavior modes in behavior-cloned policies via a short \"uncloning\" step that distills a mode classifier's redirection signal into the policy weights, with zero inference-time overhead. Improves deployment success rate by 43 points across eight tasks, generalizing across Diffusion Policy and VLA backbones.",
       "links": {
         "paper": "https://arxiv.org/abs/2606.29201",
@@ -301,6 +384,7 @@
     },
     {
       "id": "openlongtail",
+      "domains": ["Physical AI", "World Models", "3D Vision"],
       "title": "OpenLongTail: Generative Scaling of Long-Tail Driving Data",
       "authors": [
         {"name": "Lulin Liu", "equal_contribution": true},
@@ -312,10 +396,10 @@
         {"name": "Marco Pavone"},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "Grounded 4D WMs@CoRL (Best Paper)",
+      "venue": "Grounded 4D WMs@CoRL26 (Best Paper), ICLR27",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Autonomous Driving", "Video Generation", "Novel View Synthesis", "VLA"],
+      "tags": ["Physical AI", "World Models", "3D Vision", "Autonomous Driving", "VLA"],
       "description": "An open-source generative data engine that turns heterogeneous long-tail driving videos, including single dash-cam footage, into pose-grounded multi-view data for VLA policy learning. Pose-informed extrapolative view synthesis with Plücker ray conditioning fills in the missing surround views and improves closed-loop robustness on long-tail events.",
       "links": {
         "paper": "https://arxiv.org/abs/2607.09655",
@@ -326,6 +410,7 @@
     },
     {
       "id": "anadiffusion",
+      "domains": ["3D Vision"],
       "title": "AnaDiffusion: Anatomically Compositional Latent Diffusion for Controllable 3D Brain MRI Generation",
       "authors": [
         {"name": "Huiwen Han", "equal_contribution": true},
@@ -337,10 +422,10 @@
         {"name": "Degui Zhi"},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "NeurIPS",
+      "venue": "NeurIPS26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Medical Imaging", "Latent Diffusion", "3D Generation"],
+      "tags": ["3D Vision", "Medical Imaging", "Latent Diffusion", "3D Generation"],
       "description": "A compositional latent diffusion model for 3D brain MRI. It generates anatomical parts (left and right hemispheres, cerebellum and brainstem), assembles them into a whole-brain scaffold, and refines the full volume. Improves regional fidelity over monolithic baselines and lets one part be edited while the rest of the brain stays stable.",
       "links": {
         "paper": "https://arxiv.org/abs/2608.23014",
@@ -350,7 +435,63 @@
       "media": {"video": "media/anadiffusion.mp4"}
     },
     {
+      "id": "vico",
+      "domains": ["LLM & Agents"],
+      "title": "VICO: Visual Environments Co-Evolving for Vision-Language Model Reasoning",
+      "authors": [
+        {"name": "Meng Lu"},
+        {"name": "Ligeng Zhu"},
+        {"name": "Olivia Xiao"},
+        {"name": "Yuchen Zhuang"},
+        {"name": "Zihan Wang"},
+        {"name": "Kuncheng Wu"},
+        {"name": "Bangya Liu", "is_me": true},
+        {"name": "Yu Wang"},
+        {"name": "Charles Fleming"},
+        {"name": "Wenqi Shi"},
+        {"name": "Xuan Wang"}
+      ],
+      "venue": "NeurIPS26",
+      "year": 2026,
+      "status": "accepted",
+      "tags": ["LLM & Agents", "VLM", "RLVR", "Co-Evolution"],
+      "description": "A co-evolutionary framework for post-training vision-language models with verifiable rewards. An environment rewriter edits image-side structures such as scene graphs and chart tables and re-renders them, keeping task difficulty matched to the actor's current ability. Improves the base model by up to 5.0% on out-of-domain tasks across nine multimodal benchmarks.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.10782"
+      },
+      "media": {"image": "media/vico.png"}
+    },
+    {
+      "id": "veriworld",
+      "domains": ["LLM & Agents", "3D Vision"],
+      "title": "VeriWorld: A Verifiable Visual SWE-Bench for Spatial Reasoning in 3D Environments",
+      "authors": [
+        {"name": "Yan Zheng"},
+        {"name": "ShengYun Peng"},
+        {"name": "Xuyao Liang"},
+        {"name": "Xiaoyan Cong"},
+        {"name": "Nuo Chen"},
+        {"name": "Bangya Liu", "is_me": true},
+        {"name": "Zihan Wang"},
+        {"name": "Wenyan Cong"},
+        {"name": "Zhiwen Fan"},
+        {"name": "Zhangyang Wang"}
+      ],
+      "venue": "NeurIPS26",
+      "year": 2026,
+      "status": "accepted",
+      "tags": ["LLM & Agents", "3D Vision", "VLM", "Spatial Reasoning", "Benchmark"],
+      "description": "A benchmark for spatial reasoning in interactive 3D environments with executable actions and deterministic verification. Matched visual, structured, and combined inputs on the same instance separate perception from reasoning, exposing a recurring visual-to-structure gap in VLMs.",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.30226",
+        "code": "https://github.com/VITA-Group/VeriWorld",
+        "dataset": "https://huggingface.co/datasets/yanyanzheng96/VeriWorld"
+      },
+      "media": {"image": "media/veriworld.jpg"}
+    },
+    {
       "id": "byteloom",
+      "domains": ["World Models", "3D Vision"],
       "title": "ByteLOOM: Weaving Geometry-Consistent Human-Object Interactions Videos through Progressive Curriculum Learning",
       "authors": [
         {"name": "Bangya Liu", "is_me": true},
@@ -363,11 +504,11 @@
         {"name": "Suman Banerjee"},
         {"name": "Hao Zhang"}
       ],
-      "venue": "ECCV",
+      "venue": "ECCV26",
       "year": 2026,
       "status": "accepted",
       "affiliation": "ByteDance Internship",
-      "tags": ["HOI", "DiT", "3D Reconstruction", "Wan2.1"],
+      "tags": ["World Models", "3D Vision", "HOI", "DiT"],
       "description": "A human-object interaction video generator built on Wan2.1, trained on a curated open-source HOI corpus. Adds geometry-aware conditioning that fuses multi-view object references with relative coordinate maps for viewpoint-consistent synthesis.",
       "links": {
         "paper": "https://arxiv.org/abs/2512.22854",
@@ -379,14 +520,16 @@
     },
     {
       "id": "swings",
+      "domains": ["3D Vision", "Systems"],
       "title": "SwinGS: Sliding Window Gaussian Splatting for Volumetric Video Streaming with Arbitrary Length",
       "authors": [
         {"name": "Bangya Liu", "is_me": true},
         {"name": "Suman Banerjee"}
       ],
+      "venue": "arXiv24",
       "year": 2024,
       "status": "arxiv",
-      "tags": ["Gaussian Splatting", "Volumetric Video"],
+      "tags": ["3D Vision", "Systems", "Gaussian Splatting", "Volumetric Video"],
       "description": "Streaming-friendly training, delivery, and rendering of volumetric video. Combines spacetime Gaussians with MCMC and a sliding window of per-frame snapshots, removing the duration limits of prior dynamic 3DGS.",
       "links": {
         "paper": "https://arxiv.org/abs/2409.07759",
@@ -398,20 +541,24 @@
     },
     {
       "id": "transformer-slam",
+      "domains": ["3D Vision"],
       "title": "Accelerating Transformer-Based Monocular SLAM via Geometric Utility Scoring",
       "authors": [
-        {"name": "Xun Xiong", "equal_contribution": true},
+        {"name": "Xinmiao Xiong", "equal_contribution": true},
         {"name": "Bangya Liu", "is_me": true, "equal_contribution": true},
         {"name": "Hao Wang"},
-        {"name": "Dongxu Li"},
-        {"name": "Nan Chen"},
+        {"name": "Dayou Li"},
+        {"name": "Nuo Chen"},
+        {"name": "Andrew Feng"},
+        {"name": "Mingyu Ding"},
         {"name": "Suman Banerjee"},
+        {"name": "Yang Zhou"},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "IROS",
+      "venue": "IROS26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["SLAM", "Transformer", "Geometry Scoring"],
+      "tags": ["3D Vision", "SLAM", "Transformer", "Geometry Scoring"],
       "description": "LeanGate, a feed-forward frame-gating network for transformer-based monocular SLAM. Scores each frame's geometric utility before the heavy GFM stage and skips over 90% of redundant frames, cutting >85% of FLOPs and giving a 5× throughput speedup at dense-baseline accuracy.",
       "links": {
         "paper": "https://arxiv.org/abs/2604.08718",
@@ -423,7 +570,8 @@
     },
     {
       "id": "spatialstack",
-      "title": "SpatialStack: Layered Geometry-Semantic Fusion for 3D Spatial Reasoning",
+      "domains": ["3D Vision", "LLM & Agents"],
+      "title": "SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning",
       "authors": [
         {"name": "Jian Zhang", "equal_contribution": true},
         {"name": "Shijie Zhou", "equal_contribution": true},
@@ -431,10 +579,10 @@
         {"name": "Achuta Kadambi"},
         {"name": "Zhiwen Fan"}
       ],
-      "venue": "CVPR",
+      "venue": "CVPR26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["VLM", "3D Spatial Reasoning", "Geometry Foundation Model"],
+      "tags": ["3D Vision", "LLM & Agents", "VLM", "Spatial Reasoning", "Geometry Foundation Model"],
       "description": "A hierarchical fusion framework that aligns multi-level geometric features with language backbones for 3D spatial reasoning in VLMs. Captures both fine local geometry and broader semantics, with strong results across multiple benchmarks.",
       "links": {
         "paper": "https://arxiv.org/abs/2603.27437",
@@ -446,6 +594,7 @@
     },
     {
       "id": "egohoi",
+      "domains": ["World Models", "Physical AI"],
       "title": "Egocentric World Model for Photo-Realistic Hand–Object Interaction Synthesis",
       "authors": [
         {"name": "Dayou Li", "equal_contribution": true},
@@ -458,10 +607,10 @@
         {"name": "Chenyu You"},
         {"name": "Zhiwen Fan", "corresponding": true}
       ],
-      "venue": "ECCV",
+      "venue": "ECCV26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["World Model", "Egocentric", "HOI"],
+      "tags": ["World Models", "Physical AI", "Egocentric", "HOI"],
       "description": "An egocentric world model that synthesizes photo-realistic hand-object interaction videos from a first-person view. Bridges generative world-model priors with embodied scene understanding to produce VLA-friendly training data.",
       "links": {
         "paper": "https://arxiv.org/abs/2603.13615",
@@ -473,21 +622,22 @@
     },
     {
       "id": "cetcam",
+      "domains": ["World Models", "3D Vision"],
       "title": "CETCam: Camera-Controllable Video Generation via Consistent and Extensible Tokenization",
       "authors": [
-        {"name": "Zihao Zhao"},
+        {"name": "Zelin Zhao"},
         {"name": "Xinyu Gong"},
         {"name": "Bangya Liu", "is_me": true},
-        {"name": "Zixiang Song"},
-        {"name": "Junlin Zhang"},
-        {"name": "Sirui Wu"},
-        {"name": "Yu Chen"},
+        {"name": "Ziyang Song"},
+        {"name": "Jun Zhang"},
+        {"name": "Suhui Wu"},
+        {"name": "Yongxin Chen"},
         {"name": "Hao Zhang"}
       ],
-      "venue": "CVPR Findings",
+      "venue": "CVPR26 Findings",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Video Generation", "Camera Control", "Vision Foundation Model"],
+      "tags": ["World Models", "3D Vision", "Video Generation", "Camera Control"],
       "description": "A camera-controllable video generator built on a consistent, extensible token representation. Enables precise camera trajectory steering while keeping scene content stable across long, viewpoint-varying shots.",
       "links": {
         "paper": "https://arxiv.org/abs/2512.19020",
@@ -499,17 +649,18 @@
     },
     {
       "id": "mv-s2v",
+      "domains": ["World Models", "3D Vision"],
       "title": "MV-S2V: Multi-View Subject-Consistent Video Generation",
       "authors": [
-        {"name": "Zixiang Song"},
+        {"name": "Ziyang Song"},
         {"name": "Xinyu Gong"},
         {"name": "Bangya Liu", "is_me": true},
-        {"name": "Zihao Zhao"}
+        {"name": "Zelin Zhao"}
       ],
-      "venue": "SIGGRAPH",
+      "venue": "SIGGRAPH26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Multi-View", "S2V", "Video Generation", "Vision Foundation Model"],
+      "tags": ["World Models", "3D Vision", "Video Generation", "Multi-View", "S2V"],
       "description": "A multi-view-aware video generator that keeps subject identity coherent across viewpoints. Turns a few subject references into temporally stable, viewpoint-consistent video without per-subject finetuning.",
       "links": {
         "paper": "https://arxiv.org/abs/2601.17756",
@@ -521,6 +672,7 @@
     },
     {
       "id": "vefx-bench",
+      "domains": ["World Models"],
       "title": "VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects",
       "authors": [
         {"name": "Xiangbo Gao"},
@@ -539,9 +691,10 @@
         {"name": "Qing Yin"},
         {"name": "Zhengzhong Tu"}
       ],
+      "venue": "ICLR27",
       "year": 2026,
-      "status": "arxiv",
-      "tags": ["Benchmark", "Video Editing", "Reward Model"],
+      "status": "accepted",
+      "tags": ["World Models", "Video Editing", "Benchmark", "Reward Model"],
       "description": "A benchmark spanning generic video editing and VFX, covering object, style, and motion edits alongside complex visual effects. Provides paired references and human-aligned metrics for fair cross-model evaluation.",
       "links": {
         "paper": "https://arxiv.org/abs/2604.16272",
@@ -553,6 +706,7 @@
     },
     {
       "id": "privacy-aware-perception",
+      "domains": ["3D Vision", "Systems"],
       "title": "Privacy-Aware Sharing of Raw Spatial Sensor Data for Cooperative Perception",
       "authors": [
         {"name": "Bangya Liu", "is_me": true},
@@ -561,10 +715,10 @@
         {"name": "Suman Banerjee"},
         {"name": "Akarsh Prabhakara"}
       ],
-      "venue": "HotMobile",
+      "venue": "HotMobile26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["V2V", "Cooperative Perception", "Foundation Models"],
+      "tags": ["3D Vision", "Systems", "V2V", "Cooperative Perception"],
       "description": "A V2V cooperative perception scheme that shares raw spatial sensor data without leaking sensitive identifiers. Uses foundation-model-driven scrubbing to preserve scene geometry while removing privacy-revealing content.",
       "links": {
         "paper": "https://arxiv.org/pdf/2512.16265"
@@ -575,6 +729,7 @@
     },
     {
       "id": "wfm-test-time",
+      "domains": ["World Models"],
       "title": "Can Test-Time Scaling Improve World Foundation Model?",
       "authors": [
         {"name": "Wenyan Cong"},
@@ -588,10 +743,10 @@
         {"name": "Zhiwen Fan"},
         {"name": "Zhangyang Wang"}
       ],
-      "venue": "COLM",
+      "venue": "COLM25",
       "year": 2025,
       "status": "accepted",
-      "tags": ["World Foundation Model", "Test-Time Scaling"],
+      "tags": ["World Models", "Test-Time Scaling"],
       "description": "Investigates whether test-time scaling, well-known for lifting LLM reasoning, also helps world foundation models. Proposes SWIFT, a training-free strategy that improves video generation fidelity by allocating extra compute at inference.",
       "links": {
         "paper": "https://arxiv.org/pdf/2503.24320",
@@ -603,6 +758,7 @@
     },
     {
       "id": "fiesta",
+      "domains": ["Systems"],
       "title": "Sustainable Spectrum Crowdsensing",
       "authors": [
         {"name": "Yijing Zeng", "equal_contribution": true},
@@ -611,10 +767,10 @@
         {"name": "Domenico Giustiniano"},
         {"name": "Suman Banerjee"}
       ],
-      "venue": "IEEE/ACM Transactions on Networking",
+      "venue": "IEEE/ACM ToN26",
       "year": 2026,
       "status": "accepted",
-      "tags": ["Federated Learning", "Blockchain", "Spectrum Sensing"],
+      "tags": ["Systems", "Federated Learning", "Blockchain", "Spectrum Sensing"],
       "description": "A federated learning framework for crowdsensed spectrum data with blockchain-backed incentives, sustaining long-term participation across distributed sensors while protecting raw measurements from leakage.",
       "links": {
         "paper": "https://ieeexplore.ieee.org/document/10632809",
@@ -627,15 +783,17 @@
     },
     {
       "id": "machsim",
+      "domains": ["Systems"],
       "title": "MachSim: A Speedy and Scalable Flow Simulator for Traffic Distribution Prediction in Datacenter Networks",
       "year": 2024,
       "affiliation": "ByteDance Internship",
-      "tags": ["Traffic Simulator", "Datacenter Network", "Scalability"],
+      "tags": ["Systems", "Traffic Simulator", "Datacenter Network", "Scalability"],
       "description": "A scalable datacenter-network flow simulator. Treats flows as a DAG with local merging and multiprocessing, hitting 500K flows across 100 switches in 15s. Used inside ByteDance to verify config updates before rollout.",
       "links": {}
     },
     {
       "id": "meg",
+      "domains": ["Systems"],
       "title": "MEG: A RISC-V-Based System Emulation Infrastructure for Near-Data Processing",
       "authors": [
         {"name": "Jialiang Zhang"},
@@ -644,19 +802,20 @@
         {"name": "Bangya Liu", "is_me": true},
         {"name": "Jing Li"}
       ],
-      "venue": "ACM TRETS",
+      "venue": "ACM TRETS20",
       "year": 2020,
       "status": "accepted",
-      "tags": ["RISC-V", "FPGA", "Near-Data Processing"],
+      "tags": ["Systems", "RISC-V", "FPGA", "Near-Data Processing"],
       "links": {
         "paper": "https://dl.acm.org/doi/abs/10.1145/3409114"
       }
     },
     {
       "id": "rocket-chip-fpga",
+      "domains": ["Systems"],
       "title": "Rocket-Chip FPGA Transplant",
       "year": 2019,
-      "tags": ["FPGA", "RISC-V", "Linux"],
+      "tags": ["Systems", "FPGA", "RISC-V", "Linux"],
       "description": "A Verilog wrapper for Rocket-Chip plus a Linux boot flow on the Digilent Nexys4DDR, an affordable RISC-V platform for booting Linux and evaluating workloads without a pure simulator. 137★ / 29 forks on GitHub.",
       "links": {
         "github": "https://github.com/cnrv/fpga-rocket-chip"
@@ -665,6 +824,7 @@
   ],
   "honors": [
     {
+      "year": "2024–2026",
       "title": "Reviewer",
       "venue": "NeurIPS, ICLR, ICML, AAAI, ACMMM, 3DV, IROS, IEEE TCSVT"
     },

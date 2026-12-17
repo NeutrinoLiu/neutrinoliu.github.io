@@ -99,11 +99,15 @@
   const renderPubMeta = (p) => {
     const parts = [];
     const hasAuthors = (p.authors || []).length;
-    if (p.venue) parts.push(esc(p.venue.replace(' (Best Paper)', '')));
-    else if (p.status === 'in_submission') parts.push('In submission');
-    else if (p.status === 'ongoing') parts.push('Ongoing');
-    else if (hasAuthors) parts.push('arXiv');
-    if (p.year) parts.push(esc(String(p.year)));
+    const venues = p.venue ? p.venue.split(', ')
+      : p.status === 'in_submission' ? ['In submission']
+      : p.status === 'ongoing' ? ['Ongoing']
+      : hasAuthors ? ['arXiv'] : [];
+    const badges = venues.map((v) => v.endsWith(' (Best Paper)')
+      ? `<span class="pub__venue pub__venue--award"><i class="fa-solid fa-trophy"></i> ${esc(v.replace(' (Best Paper)', ''))} · Best Paper</span>`
+      : `<span class="pub__venue">${esc(v)}</span>`).join('');
+    if (badges) parts.push(badges);
+    if (p.year && !p.venue) parts.push(esc(String(p.year)));
     return parts.join(' · ');
   };
 
@@ -114,6 +118,9 @@
       `<div class="banner__inner">${linkify(data.announcement)}</div>`;
     bannerEl.classList.add('banner');
   }
+  const syncBannerHeight = () =>
+    document.documentElement.style.setProperty('--banner-h', `${bannerEl.offsetHeight}px`);
+  new ResizeObserver(syncBannerHeight).observe(bannerEl);
 
   /* ────── about ────── */
   const profile = data.profile;
@@ -193,29 +200,54 @@
     .sort((a, b) => parseDate(b.end) - parseDate(a.end) || parseDate(b.start) - parseDate(a.start));
 
   const renderExpRow = (e) => `
-    <div class="exp">
-      <div class="exp__when">${esc(e.start || '')}${e.end ? ` – ${esc(e.end)}` : ''}</div>
+    <li class="exp">
+      ${e.logo
+        ? `<img class="exp__logo${e.logo_fill ? ' exp__logo--fill' : ''}" src="${esc(e.logo)}" alt="" width="32" height="32" />`
+        : '<span class="exp__logo"></span>'}
       <div class="exp__main">
-        <div class="exp__role">${esc(e.role || '')}</div>
-        <div class="exp__org">${e.url
+        <span class="exp__org">${e.url
           ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.org || '')}</a>`
-          : esc(e.org || '')}</div>
-        ${e.detail ? `<div class="exp__detail">${esc(e.detail)}</div>` : ''}
+          : esc(e.org || '')}</span>
+        <span class="exp__role">${esc(e.role || '')}</span>
+        ${e.detail ? `<span class="exp__detail">${esc(e.detail)}</span>` : ''}
+        <span class="exp__when">${esc(e.start || '')}${e.end ? ` – ${esc(e.end)}` : ''}${e.location ? ` · ${esc(e.location)}` : ''}</span>
       </div>
-      ${e.location ? `<div class="exp__where">${esc(e.location)}</div>` : ''}
+    </li>
+  `;
+
+  const renderExpCol = (title, rows) => `
+    <div>
+      <h2 class="section-title">${title}</h2>
+      <ul class="exp-list">${rows.map(renderExpRow).join('')}</ul>
     </div>
   `;
 
   document.getElementById('experience').innerHTML = `
-    <h2 class="section-title">Experience</h2>
-    ${expSorted.map(renderExpRow).join('')}
+    <div class="exp-cols">
+      ${renderExpCol('Education', expSorted.filter((e) => e.type === 'education').sort((a, b) => parseDate(b.start) - parseDate(a.start)))}
+      ${renderExpCol('Experience', expSorted.filter((e) => e.type !== 'education'))}
+    </div>
+  `;
+
+  /* ────── news ────── */
+  document.getElementById('news').innerHTML = `
+    <h2 class="section-title">News</h2>
+    <ul class="news">
+      ${(data.news || []).map((n) => `<li><time>${esc(n.date || '')}</time><div>${linkify(n.text || '')}</div></li>`).join('')}
+    </ul>
   `;
 
   /* ────── projects ────── */
   const leadSet = new Set(data.lead || []);
   const coleadSet = new Set(data.colead || []);
   document.getElementById('projects').innerHTML = `
-    <h2 class="section-title">Projects<span class="star-legend"><i class="fa-solid fa-star"></i> led <i class="fa-regular fa-star"></i> co-led</span></h2>
+    <div class="section-head">
+      <h2 class="section-title">Projects</h2>
+      <div class="filters">
+        <button class="filter" data-key="led" aria-pressed="false"><i class="fa-solid fa-star"></i> led <i class="fa-regular fa-star"></i> co-led</button>
+        ${(data.domains || []).map((t) => `<button class="filter" data-key="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}
+      </div>
+    </div>
     ${(data.projects || []).filter((p) => !p.hidden).map((p) => {
       const meta = renderPubMeta(p);
       const aff = p.affiliation ? esc(p.affiliation) : '';
@@ -227,9 +259,6 @@
         : coleadSet.has(p.id)
           ? '<i class="fa-regular fa-star pub__star" aria-label="Co-led" title="Co-led"></i>'
           : '';
-      const award = (p.venue || '').includes('(Best Paper)')
-        ? '<span class="pub__award"><i class="fa-solid fa-trophy"></i> Best Paper</span>'
-        : '';
       const video = p.media && p.media.video ? esc(p.media.video) : '';
       const image = p.media && p.media.image ? esc(p.media.image) : '';
       const hasMedia = !!(video || image);
@@ -241,7 +270,7 @@
       const mediaBlock = hasMedia ? `<div class="pub__media">${mediaInner}</div>` : '';
       const body = `
         <div class="pub__body">
-          ${head || star ? `<p class="pub__meta">${award}${star}${head}</p>` : ''}
+          ${head || star ? `<p class="pub__meta">${star}${head}</p>` : ''}
           <h3 class="pub__title">${esc(p.title)}</h3>
           ${hasAuthors ? `<p class="pub__authors">${renderAuthors(p.authors)}</p>` : ''}
           ${p.description ? `<p class="pub__desc">${esc(p.description)}</p>` : ''}
@@ -252,9 +281,26 @@
       const cls = ['pub'];
       if (star) cls.push('is-highlight');
       if (hasMedia) cls.push('has-media');
-      return `<article class="${cls.join(' ')}">${mediaBlock}${body}</article>`;
+      const keys = [...(p.domains || [])];
+      if (leadSet.has(p.id) || coleadSet.has(p.id)) keys.push('led');
+      return `<article class="${cls.join(' ')}" data-keys="${esc(keys.join('|'))}">${mediaBlock}${body}</article>`;
     }).join('')}
   `;
+
+  /* ────── project filters: union of selected tags, none selected shows all ────── */
+  const activeFilters = new Set();
+  document.querySelector('#projects .filters').addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter');
+    if (!btn) return;
+    const key = btn.dataset.key;
+    if (activeFilters.has(key)) activeFilters.delete(key); else activeFilters.add(key);
+    btn.classList.toggle('is-on', activeFilters.has(key));
+    btn.setAttribute('aria-pressed', activeFilters.has(key));
+    document.querySelectorAll('#projects .pub').forEach((el) => {
+      const show = !activeFilters.size || el.dataset.keys.split('|').some((k) => activeFilters.has(k));
+      el.classList.toggle('is-filtered', !show);
+    });
+  });
 
   /* ────── lazy card videos: load and play near the viewport, pause when off-screen ────── */
   const cardVideos = document.querySelectorAll('.pub__media video[data-src]');
