@@ -148,7 +148,7 @@
     "fiesta", "machsim", "rocket-chip-fpga"
   ],
   "colead": [
-    "ipe", "touchscale", "touchtwin", "spatialstack", "ego2contact"
+    "ipe", "touchscale", "touchtwin", "spatialstack", "ego2contact", "egohoi"
   ],
   "domains": ["Physical AI", "World Models", "3D Vision", "LLM & Agents", "Systems"],
   "projects": [
@@ -637,6 +637,7 @@
       "venue": "CVPR26 Findings",
       "year": 2026,
       "status": "accepted",
+      "affiliation": "ByteDance Internship",
       "tags": ["World Models", "3D Vision", "Video Generation", "Camera Control"],
       "description": "A camera-controllable video generator built on a consistent, extensible token representation. Enables precise camera trajectory steering while keeping scene content stable across long, viewpoint-varying shots.",
       "links": {
@@ -660,6 +661,7 @@
       "venue": "SIGGRAPH26",
       "year": 2026,
       "status": "accepted",
+      "affiliation": "ByteDance Internship",
       "tags": ["World Models", "3D Vision", "Video Generation", "Multi-View", "S2V"],
       "description": "A multi-view-aware video generator that keeps subject identity coherent across viewpoints. Turns a few subject references into temporally stable, viewpoint-consistent video without per-subject finetuning.",
       "links": {
