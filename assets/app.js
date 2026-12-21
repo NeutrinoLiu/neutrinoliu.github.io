@@ -302,6 +302,12 @@
     });
   });
 
+  /* ────── media loading bar: hide once the image or first video frame is in ────── */
+  ['load', 'loadeddata'].forEach((ev) => document.getElementById('projects').addEventListener(ev, (e) => {
+    const box = e.target.closest('.pub__media');
+    if (box) box.classList.add('is-loaded');
+  }, true));
+
   /* ────── lazy card videos: load and play near the viewport, pause when off-screen ────── */
   const cardVideos = document.querySelectorAll('.pub__media video[data-src]');
   if ('IntersectionObserver' in window) {
